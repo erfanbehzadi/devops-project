@@ -1,5 +1,12 @@
-# Prerequisites
-#######
+# Jenkins / Maven CI project
+
+![GitHub Actions](https://github.com/erfanbehzadi/devops-project/actions/workflows/ci.yml/badge.svg?branch=main)
+
+## Automated validation
+
+GitHub Actions runs `mvn clean verify` on Java 11 and confirms that the WAR artifact is produced. The Jenkinsfile contains the environment-specific SonarQube and Nexus stages; those require a configured Jenkins controller, plugins, tools, and credentials and are not simulated by this GitHub workflow.
+
+## Prerequisites
 - JDK 11 
 - Maven 3 
 - MySQL 8
