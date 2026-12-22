@@ -71,6 +71,8 @@ target/vprofile-v2.war
 
 The repository includes SQL database dumps:
 
+The public dumps intentionally contain schema and role definitions only. User records, personal details, and password hashes have been removed. Create a local test account through the application's registration flow after importing the schema.
+
 - `src/main/resources/db_backup.sql`
 - `src/main/resources/accountsdb.sql`
 
